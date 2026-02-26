@@ -59,6 +59,7 @@ Claude Code agents for common tasks. Invoke with `/agent-name`.
 | fhir-mapping | `/fhir-mapping` | Generate FHIR resource mappings |
 | feature | `/feature` | Create new app features and screens |
 | release | `/release` | Create release notes for new versions |
+| clinical-score | `/clinical-score` | Generate clinical decision support scoring tools |
 
 ### Planning
 

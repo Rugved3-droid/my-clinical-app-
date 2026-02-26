@@ -15,6 +15,7 @@ This directory contains Claude Code agents to assist with developing your digita
 | `/fhir-mapping` | Generate FHIR resource mappings |
 | `/feature` | Create new app features and screens |
 | `/release` | Create release notes |
+| `/clinical-score` | Generate clinical decision support scoring tools |
 
 ### Planning Agents
 
@@ -115,6 +116,18 @@ Creates release notes with migration guides.
 **Use when:**
 - Preparing a version release
 - Documenting breaking changes
+
+---
+
+### `/clinical-score` - Clinical Score Generator
+
+Generates validated clinical decision support scoring tools with FHIR-compliant data capture.
+
+**Use when:**
+- Adding a clinical scoring tool (HEART, qSOFA, WELLS, CHA2DS2-VASc, etc.)
+- Creating FHIR Questionnaire forms for clinical data capture
+- Generating score calculation logic with risk stratification
+- Mapping clinical score results to FHIR Observations
 
 ## Planning Agents
 
