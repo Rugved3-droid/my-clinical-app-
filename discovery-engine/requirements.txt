@@ -1,0 +1,8 @@
+PyYAML==6.0.3
+anndata==0.12.19
+h5py==3.16.0
+numpy==2.4.6
+pandas==2.3.3
+scanpy==1.11.5
+scipy==1.17.1
+statsmodels==0.15.0
